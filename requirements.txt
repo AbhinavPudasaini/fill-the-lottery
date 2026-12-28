@@ -1,0 +1,8 @@
+paddlepaddle==3.2.0
+paddleocr>=3.0,<4.0
+langchain>=0.3,<2.0
+langchain-google-genai>=2.0,<5.0
+pydantic>=2.0,<3.0
+python-dotenv>=1.0,<2.0
+playwright>=1.50,<2.0
+stagehand>=4.0,<5.0
